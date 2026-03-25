@@ -1,0 +1,25 @@
+@import "./variables";
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-width: 360px;
+
+  background: $color-bg-day;
+  color: $color-text-day;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 12px;
+  }
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
